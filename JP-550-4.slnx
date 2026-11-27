@@ -7,6 +7,8 @@
   <Project Path="C#14/C#14.csproj" Id="e77c17ca-1512-431c-b1d0-d8b9d8972052" />
   <Project Path="C#15/C#15.csproj" Id="e037e455-3601-4753-817f-ebc0cd640514" />
   <Project Path="C#16/C#16.csproj" Id="a1068409-d2ed-45b6-90bf-9202b4497c66" />
+  <Project Path="C#17/C#17.csproj" Id="915ba05a-0f74-4813-a5f7-5d82bc2e5ac8" />
+  <Project Path="C#18/C#18.csproj" Id="a49df1fd-297d-4c40-b2e2-3234d95b4cd9" />
   <Project Path="C#2/C#3.csproj" />
   <Project Path="C#4/C#4.csproj" Id="af03c882-5ddf-48dc-a2ea-56ad7d306a08" />
   <Project Path="C#5/C#5.csproj" Id="b2fd99dd-9d0a-4213-97a1-4b5ed8f34e9a" />
